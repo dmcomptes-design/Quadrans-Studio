@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Quadrans Studio</title>
+    
+    <!-- ===== META TAGS SEO ===== -->
+    <meta name="description" content="Contactez Quadrans Studio pour toute question sur nos logiciels de gestion pour auto-entrepreneurs. Réponse sous 24h." />
+    <meta name="robots" content="index, follow" />
+    
+    <!-- ===== OPEN GRAPH ===== -->
+    <meta property="og:title" content="Contact - Quadrans Studio" />
+    <meta property="og:description" content="Contactez Quadrans Studio pour toute question sur nos logiciels." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://quadrans-studio.netlify.app/contact.html" />
+    
+    <!-- ===== TWITTER CARDS ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Contact - Quadrans Studio" />
+    <meta name="twitter:description" content="Contactez Quadrans Studio pour toute question sur nos logiciels." />
+    
+    <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="bg-[#1a2b4c] text-white shadow-lg fixed w-full top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="/" class="flex items-center gap-3">
+                <img src="images/logo-quadrans.png" alt="Quadrans Studio" class="h-12 w-auto rounded-md" />
+            </a>
+            <nav class="space-x-6 hidden md:block">
+                <a href="/" class="hover:text-[#c9a84c] transition">Accueil</a>
+                <a href="boutique.html" class="hover:text-[#c9a84c] transition">Boutique</a>
+                <a href="sur-mesure.html" class="hover:text-[#c9a84c] transition">Sur mesure</a>
+                <a href="apropos.html" class="hover:text-[#c9a84c] transition">À propos</a>
+                <a href="contact.html" class="hover:text-[#c9a84c] transition text-[#c9a84c]">Contact</a>
+            </nav>
+            <button id="menu-toggle" class="md:hidden text-white text-2xl">☰</button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#1a2b4c] px-4 pb-4">
+            <a href="/" class="block py-2 hover:text-[#c9a84c]">Accueil</a>
+            <a href="boutique.html" class="block py-2 hover:text-[#c9a84c]">Boutique</a>
+            <a href="sur-mesure.html" class="block py-2 hover:text-[#c9a84c]">Sur mesure</a>
+            <a href="apropos.html" class="block py-2 hover:text-[#c9a84c]">À propos</a>
+            <a href="contact.html" class="block py-2 hover:text-[#c9a84c]">Contact</a>
+        </div>
+    </header>
+
+    <!-- ===== BANDEAU ===== -->
+    <section class="bg-gradient-to-r from-[#1a2b4c] to-[#2a3f64] text-white pt-32 pb-12">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold">Contact</h1>
+            <p class="text-xl text-gray-300 mt-2">Une question ? On est là pour vous répondre</p>
+        </div>
+    </section>
+
+    <!-- ===== CONTENU ===== -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-4xl">
+
+            <!-- ===== FORMULAIRE NETLIFY FORMS ===== -->
+            <div class="bg-white rounded-2xl shadow-xl p-8">
+                <h2 class="text-2xl font-bold text-[#1a2b4c] mb-6">📩 Envoyez-nous un message</h2>
+                
+                <!-- 
+                    ⚠️ CONFIGURATION NETLIFY FORMS :
+                    - name="contact" : Nom du formulaire (DOIT correspondre au champ caché)
+                    - data-netlify="true" : Active Netlify Forms
+                    - netlify-honeypot="bot-field" : Anti-spam
+                -->
+                <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="space-y-4" id="contact-form">
+                    
+                    <!-- ⚠️ CHAMP OBLIGATOIRE : Doit correspondre au name du formulaire -->
+                    <input type="hidden" name="form-name" value="contact" />
+                    
+                    <!-- Champ honeypot (anti-spam) -->
+                    <p class="hidden">
+                        <label>Ne remplis pas ce champ si tu es humain : <input name="bot-field" /></label>
+                    </p>
+
+                    <!-- Nom -->
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Nom complet *</label>
+                        <input type="text" id="name" name="name" required 
+                               class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#c9a84c] focus:border-transparent transition" 
+                               placeholder="Jean Dupont" />
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email *</label>
+                        <input type="email" id="email" name="email" required 
+                               class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#c9a84c] focus:border-transparent transition" 
+                               placeholder="jean@email.com" />
+                    </div>
+
+                    <!-- Téléphone -->
+                    <div>
+                        <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Téléphone (optionnel)</label>
+                        <input type="tel" id="phone" name="phone" 
+                               class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#c9a84c] focus:border-transparent transition" 
+                               placeholder="01 23 45 67 89" />
+                    </div>
+
+                    <!-- Sujet -->
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Sujet *</label>
+                        <select id="subject" name="subject" required class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#c9a84c] focus:border-transparent transition">
+                            <option value="">Sélectionnez un sujet</option>
+                            <option value="information">Demande d'information</option>
+                            <option value="support">Support technique</option>
+                            <option value="devis">Devis sur mesure</option>
+                            <option value="facturation">Facturation / Paiement</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+
+                    <!-- Message -->
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message *</label>
+                        <textarea id="message" name="message" rows="5" required 
+                                  class="w-full border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-[#c9a84c] focus:border-transparent transition" 
+                                  placeholder="Décrivez votre demande en détail..."></textarea>
+                    </div>
+
+                    <!-- Bouton d'envoi -->
+                    <button type="submit" id="submit-btn" 
+                            class="w-full bg-[#c9a84c] hover:bg-[#b8963a] text-[#1a2b4c] font-bold px-8 py-3 rounded-lg transition shadow-md hover:shadow-lg">
+                        📨 Envoyer le message
+                    </button>
+
+                    <p class="text-xs text-gray-400 text-center mt-2">* Champs obligatoires • Réponse sous 24h ouvrées</p>
+                </form>
+            </div>
+
+            <!-- ===== INFORMATIONS DE CONTACT ===== -->
+            <div class="mt-8 bg-white rounded-2xl shadow-xl p-8">
+                <h2 class="text-2xl font-bold text-[#1a2b4c] mb-6">📞 Nous contacter</h2>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div class="w-10 h-10 bg-[#1a2b4c]/10 rounded-full flex items-center justify-center text-[#1a2b4c] text-xl flex-shrink-0">✉️</div>
+                        <div>
+                            <p class="font-medium text-[#1a2b4c]">Email</p>
+                            <a href="mailto:quadrans-studio@outlook.fr" class="text-gray-600 hover:text-[#c9a84c] transition">
+                                quadrans-studio@outlook.fr
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 p-4 bg-[#f8f6f0] rounded-xl border border-[#c9a84c]/30">
+                        <p class="text-sm text-gray-600 text-center">
+                            💬 <strong>Réponse garantie sous 24h</strong><br />
+                            Nous lisons et répondons à tous les messages.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== FAQ ===== -->
+            <div class="mt-8 bg-white rounded-2xl shadow-xl p-8">
+                <h3 class="text-xl font-bold text-[#1a2b4c] text-center mb-4">❓ Questions fréquentes</h3>
+                <div class="grid md:grid-cols-2 gap-4 text-sm">
+                    <div>
+                        <p class="font-semibold text-[#1a2b4c]">Comment fonctionne la licence ?</p>
+                        <p class="text-gray-600">Paiement unique, licence à vie. Mises à jour incluses 1 an.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-[#1a2b4c]">Puis-je changer d'offre ?</p>
+                        <p class="text-gray-600">Oui, avec l'offre Migration Pro à 40€.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-[#1a2b4c]">Les données sont-elles sécurisées ?</p>
+                        <p class="text-gray-600">Hébergement en France, conformité RGPD.</p>
+                    </div>
+                    <div>
+                        <p class="font-semibold text-[#1a2b4c]">Quel est le délai de réponse ?</p>
+                        <p class="text-gray-600">Nous répondons sous 24h ouvrées.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-[#0f1a2e] text-gray-400 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <div class="mb-4">
+                <img src="images/logo-quadrans-white.png" alt="Quadrans Studio" class="h-8 mx-auto" />
+            </div>
+            <p class="text-lg text-white font-semibold mb-2">Quadrans Studio</p>
+            <p>© 2026 — Des logiciels qui simplifient votre quotidien</p>
+            <p class="text-sm mt-2">Paiement sécurisé par Lemon Squeezy</p>
+            <div class="flex justify-center gap-6 mt-4 text-sm">
+                <a href="mentions-legales.html" class="hover:text-[#c9a84c] transition">Mentions légales</a>
+                <a href="cgv.html" class="hover:text-[#c9a84c] transition">CGV</a>
+                <a href="politique-confidentialite.html" class="hover:text-[#c9a84c] transition">Politique de confidentialité</a>
+                <a href="contact.html" class="hover:text-[#c9a84c] transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const form = document.getElementById('contact-form');
+            const btn = document.getElementById('submit-btn');
+
+            // Message de succès si ?success=true dans l'URL
+            const urlParams = new URLSearchParams(window.location.search);
+            if (urlParams.get('success') === 'true') {
+                const msg = document.createElement('div');
+                msg.className = 'bg-green-100 border border-green-400 text-green-700 px-6 py-4 rounded-xl mb-6 text-center';
+                msg.innerHTML = '✅ <strong>Message envoyé avec succès !</strong><br />Nous vous répondrons dans les plus brefs délais.';
+                const container = document.querySelector('.bg-white.rounded-2xl.shadow-xl.p-8');
+                if (container) {
+                    container.parentNode.insertBefore(msg, container);
+                    setTimeout(() => { msg.style.display = 'none'; }, 5000);
+                }
+            }
+
+            // Gestion du bouton pendant l'envoi
+            if (form) {
+                form.addEventListener('submit', function() {
+                    if (btn) {
+                        btn.textContent = '⏳ Envoi en cours...';
+                        btn.disabled = true;
+                        btn.style.opacity = '0.7';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
